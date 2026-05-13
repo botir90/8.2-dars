@@ -1,0 +1,18 @@
+docker --version
+docker info
+docker run hello-world
+docker pull nginx
+docker run -d -p 8080:80 nginx
+docker ps
+docker ps -a
+docker stop container_id
+docker rm container_id
+docker logs container_id
+docker exec -it container_id bash
+docker run hello-world
+docker pull ubuntu
+docker run -it ubuntu bash
+docker run -d nginx
+docker ps
+docker stop container_id
+docker rm container_id
